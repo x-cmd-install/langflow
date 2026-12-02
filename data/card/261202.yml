@@ -1,0 +1,205 @@
+about:
+  description: "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
+  license: MIT
+  homepage: http://www.langflow.org
+  head: 177862e
+  archived: false
+  latestVersion: "v1.13.5"
+  latestRelease: "v1.13.5"
+  latestPrerelease: "1.8.0.rc6"
+  collectedAt: 2026-12-02T23:53:29Z
+timeline:
+  created: 2023-02-08
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-01
+  lastRelease: 2026-12-01
+  lastPrerelease: 2026-03-05
+popularity:
+  star: 157073
+  watcher: 525
+  fork: 10483
+  release: 323
+  contributor: 437
+  pullRequest: 12243
+  issue: 3647
+language:
+  Python: 42303805
+  TypeScript: 12307410
+  JavaScript: 4194024
+  CSS: 93759
+  Makefile: 59908
+  Shell: 51785
+  Dockerfile: 37716
+  PowerShell: 5904
+  Batchfile: 4447
+  HTML: 1091
+  Mako: 789
+totalBytes: 59060638
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 7
+    mergedPR: 311
+    openPR: 215
+    closedIssue: 34
+    openIssue: 34
+    commit: 128
+  last60d:
+    since: 2026-10-03
+    release: 12
+    mergedPR: 572
+    openPR: 361
+    closedIssue: 75
+    openIssue: 51
+    commit: 523
+  last90d:
+    since: 2026-09-03
+    release: 16
+    mergedPR: 844
+    openPR: 483
+    closedIssue: 138
+    openIssue: 58
+    commit: 993
+  last180d:
+    since: 2026-06-05
+    release: 28
+    mergedPR: 1711
+    openPR: 618
+    closedIssue: 254
+    openIssue: 76
+    commit: 2423
+  last360d:
+    since: 2025-12-07
+    release: 51
+    mergedPR: 2988
+    openPR: 878
+    closedIssue: 526
+    openIssue: 133
+    commit: 4714
+  last720d:
+    since: 2024-12-12
+    release: 78
+    mergedPR: 5493
+    openPR: 1166
+    closedIssue: 1823
+    openIssue: 208
+    commit: 5034
+total:
+  release: 323
+  mergedPR: 8322
+  openPR: 1186
+  closedIssue: 3437
+  openIssue: 210
+  commit: 19731
+---
+path: /home/runner/.x-repo/github.com/langflow-ai/langflow
+collectedAt: 2026-12-02T23:55:44Z
+loc:
+  Python:
+    code: 837490
+    comments: 48098
+    blanks: 167334
+    files: 5015
+  Json:
+    code: 414702
+    comments: 0
+    blanks: 20
+    files: 506
+  Tsx:
+    code: 178177
+    comments: 7637
+    blanks: 19434
+    files: 1380
+  TypeScript:
+    code: 142923
+    comments: 12646
+    blanks: 22141
+    files: 1355
+  Jsx:
+    code: 27175
+    comments: 4
+    blanks: 50
+    files: 207
+  JavaScript:
+    code: 18144
+    comments: 367
+    blanks: 1659
+    files: 542
+  Svg:
+    code: 15701
+    comments: 68
+    blanks: 90
+    files: 297
+  Sh:
+    code: 8608
+    comments: 406
+    blanks: 899
+    files: 541
+  Css:
+    code: 4518
+    comments: 310
+    blanks: 769
+    files: 23
+  Toml:
+    code: 2559
+    comments: 642
+    blanks: 276
+    files: 35
+  Yaml:
+    code: 1115
+    comments: 373
+    blanks: 118
+    files: 24
+  Makefile:
+    code: 1086
+    comments: 69
+    blanks: 197
+    files: 3
+  Dockerfile:
+    code: 555
+    comments: 191
+    blanks: 136
+    files: 14
+  Batch:
+    code: 145
+    comments: 12
+    blanks: 23
+    files: 2
+  PowerShell:
+    code: 137
+    comments: 20
+    blanks: 25
+    files: 2
+  Ini:
+    code: 32
+    comments: 58
+    blanks: 23
+    files: 1
+  Bitbake:
+    code: 30
+    comments: 0
+    blanks: 3
+    files: 1
+  Html:
+    code: 26
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 17059
+    blanks: 5626
+    files: 128
+  Text:
+    code: 0
+    comments: 499
+    blanks: 84
+    files: 81
+total:
+  code: 1654428
+  comments: 88638
+  blanks: 219042
+  files: 10158
+---
+
+---
