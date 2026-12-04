@@ -14,11 +14,11 @@ x install langflow
 
 ## Code insight
 
-Total: **1,653,123** lines of code across **8463** files in the top 5 languages.
+Total: **1,653,304** lines of code across **8464** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 837,490 | 48,098 | 167,334 | 5015 |
+| Python | 837,671 | 48,098 | 167,352 | 5016 |
 | Json | 414,702 | 0 | 20 | 506 |
 | Tsx | 178,177 | 7,637 | 19,434 | 1380 |
 | TypeScript | 142,923 | 12,646 | 22,141 | 1355 |
@@ -33,27 +33,27 @@ Total: **1,653,123** lines of code across **8463** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.13.5` (2026-12-01)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 157,073 · **Forks**: 10,483 · **Open issues**: 3,647 · **Contributors**: 437
+- **Stars**: 157,090 · **Forks**: 10,490 · **Open issues**: 3,650 · **Contributors**: 437
 
 ## Totals (cumulative)
 
-- **Releases**: 323 · **Merged PRs**: 8322 · **Open PRs**: 1186 · **Closed issues**: 3437 · **Open issues**: 210 · **Commits**: 19731
+- **Releases**: 323 · **Merged PRs**: 8336 · **Open PRs**: 1201 · **Closed issues**: 3437 · **Open issues**: 213 · **Commits**: 19733
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 7 | 311 | 215 | 34 | 34 | 128 |
-| last60d | 2026-10-03 | 12 | 572 | 361 | 75 | 51 | 523 |
-| 90d | 2026-09-03 | 16 | 844 | 483 | 138 | 58 | 993 |
-| last180d | 2026-06-05 | 28 | 1711 | 618 | 254 | 76 | 2423 |
-| 360d | 2025-12-07 | 51 | 2988 | 878 | 526 | 133 | 4714 |
-| last720d | 2024-12-12 | 78 | 5493 | 1166 | 1823 | 208 | 5034 |
+| 30d | 2026-11-04 | 7 | 282 | 212 | 30 | 37 | 130 |
+| last60d | 2026-10-05 | 12 | 575 | 365 | 72 | 53 | 525 |
+| 90d | 2026-09-05 | 16 | 838 | 492 | 136 | 60 | 995 |
+| last180d | 2026-06-07 | 28 | 1722 | 630 | 254 | 79 | 2425 |
+| 360d | 2025-12-09 | 51 | 2993 | 890 | 523 | 136 | 4716 |
+| last720d | 2024-12-14 | 78 | 5490 | 1180 | 1816 | 211 | 5004 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for langflow lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:56:07Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:49:10Z._
