@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5913,
       "digest": "sha256:2997ddab8a3782a513dc604622bc38e6c4beccf28754bbb6acc666b1956aa69f",
-      "download_count": 11,
+      "download_count": 14,
       "created_at": "2026-12-01T17:32:29Z",
       "updated_at": "2026-12-01T17:32:29Z",
       "browser_download_url": "https://github.com/langflow-ai/langflow/releases/download/v1.13.5/langflow-1.13.5-py3-none-any.whl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 18061199,
       "digest": "sha256:7664f09399201ca92b819754fc6fc697955db13b0d99504c56b5c852168648c6",
-      "download_count": 21,
+      "download_count": 29,
       "created_at": "2026-12-01T17:32:30Z",
       "updated_at": "2026-12-01T17:32:31Z",
       "browser_download_url": "https://github.com/langflow-ai/langflow/releases/download/v1.13.5/langflow_base-1.13.5-py3-none-any.whl"
