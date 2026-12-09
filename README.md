@@ -14,15 +14,15 @@ x install langflow
 
 ## Code insight
 
-Total: **1,653,313** lines of code across **8464** files in the top 5 languages.
+Total: **1,983,033** lines of code across **9655** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 837,680 | 48,098 | 167,354 | 5016 |
-| Json | 414,702 | 0 | 20 | 506 |
-| Tsx | 178,177 | 7,637 | 19,434 | 1380 |
-| TypeScript | 142,923 | 12,646 | 22,141 | 1355 |
-| Jsx | 27,175 | 4 | 50 | 207 |
+| Python | 961,280 | 50,454 | 189,483 | 5807 |
+| Json | 566,001 | 0 | 20 | 579 |
+| Tsx | 207,162 | 8,189 | 21,361 | 1562 |
+| TypeScript | 162,137 | 13,458 | 23,796 | 1497 |
+| Jsx | 27,248 | 4 | 51 | 210 |
 
 ## Source
 
@@ -32,35 +32,35 @@ Total: **1,653,313** lines of code across **8464** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.13.5` (2026-12-01)
-- **Last commit**: 2026-12-06
+- **Latest**: `v1.14.0` (2026-12-08)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 157,156 · **Forks**: 10,504 · **Open issues**: 3,661 · **Contributors**: 437
+- **Stars**: 157,179 · **Forks**: 10,515 · **Open issues**: 3,663 · **Contributors**: 449
 
 ## Totals (cumulative)
 
-- **Releases**: 323 · **Merged PRs**: 8373 · **Open PRs**: 1225 · **Closed issues**: 3440 · **Open issues**: 221 · **Commits**: 19734
+- **Releases**: 324 · **Merged PRs**: 8393 · **Open PRs**: 1222 · **Closed issues**: 3442 · **Open issues**: 221 · **Commits**: 20079
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 4 | 285 | 215 | 28 | 36 | 78 |
-| last60d | 2026-10-09 | 11 | 541 | 379 | 68 | 57 | 375 |
-| 90d | 2026-09-09 | 15 | 862 | 510 | 131 | 67 | 920 |
-| last180d | 2026-06-11 | 27 | 1691 | 646 | 248 | 86 | 2358 |
-| 360d | 2025-12-13 | 51 | 2987 | 911 | 517 | 144 | 4637 |
-| last720d | 2024-12-18 | 78 | 5483 | 1202 | 1796 | 219 | 4969 |
+| 30d | 2026-11-09 | 5 | 275 | 207 | 26 | 31 | 372 |
+| last60d | 2026-10-10 | 12 | 561 | 374 | 68 | 56 | 891 |
+| 90d | 2026-09-10 | 16 | 873 | 506 | 132 | 67 | 1436 |
+| last180d | 2026-06-12 | 28 | 1703 | 639 | 248 | 86 | 2874 |
+| 360d | 2025-12-14 | 52 | 3003 | 907 | 519 | 144 | 5153 |
+| last720d | 2024-12-19 | 79 | 5484 | 1199 | 1792 | 219 | 5291 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [langflow-1.13.5-py3-none-any.whl](https://github.com/langflow-ai/langflow/releases/download/v1.13.5/langflow-1.13.5-py3-none-any.whl) | 5.8 KiB | `other` |
-| [langflow_base-1.13.5-py3-none-any.whl](https://github.com/langflow-ai/langflow/releases/download/v1.13.5/langflow_base-1.13.5-py3-none-any.whl) | 17.2 MiB | `other` |
+| [langflow-1.14.0-py3-none-any.whl](https://github.com/langflow-ai/langflow/releases/download/v1.14.0/langflow-1.14.0-py3-none-any.whl) | 5.8 KiB | `other` |
+| [langflow_base-1.14.0-py3-none-any.whl](https://github.com/langflow-ai/langflow/releases/download/v1.14.0/langflow_base-1.14.0-py3-none-any.whl) | 18.1 MiB | `other` |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for langflow lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:42:33Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:15:53Z._
