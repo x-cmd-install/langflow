@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5969,
       "digest": "sha256:85498f85155dfedf4a34c40ba9f0818f0fbfeb995c8f9c34721f1b20331a5ae4",
-      "download_count": 11,
+      "download_count": 14,
       "created_at": "2026-12-08T23:48:05Z",
       "updated_at": "2026-12-08T23:48:06Z",
       "browser_download_url": "https://github.com/langflow-ai/langflow/releases/download/v1.14.0/langflow-1.14.0-py3-none-any.whl"
