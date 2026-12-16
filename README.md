@@ -32,35 +32,35 @@ Total: **1,989,380** lines of code across **9697** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.14.0` (2026-12-08)
+- **Latest**: `v1.14.1` (2026-12-15)
 - **Last commit**: 2026-12-15
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 157,294 · **Forks**: 10,502 · **Open issues**: 3,673 · **Contributors**: 452
+- **Stars**: 157,327 · **Forks**: 10,504 · **Open issues**: 3,675 · **Contributors**: 452
 
 ## Totals (cumulative)
 
-- **Releases**: 324 · **Merged PRs**: 8443 · **Open PRs**: 1263 · **Closed issues**: 3452 · **Open issues**: 221 · **Commits**: 20125
+- **Releases**: 325 · **Merged PRs**: 8444 · **Open PRs**: 1267 · **Closed issues**: 3459 · **Open issues**: 216 · **Commits**: 20125
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 4 | 264 | 252 | 23 | 28 | 318 |
-| last60d | 2026-10-16 | 11 | 528 | 418 | 70 | 52 | 820 |
-| 90d | 2026-09-16 | 16 | 870 | 547 | 131 | 69 | 1400 |
-| last180d | 2026-06-18 | 28 | 1708 | 689 | 249 | 84 | 2836 |
-| 360d | 2025-12-20 | 50 | 3002 | 951 | 514 | 127 | 5148 |
-| last720d | 2024-12-25 | 79 | 5498 | 1238 | 1787 | 219 | 5297 |
+| 30d | 2026-11-16 | 5 | 249 | 253 | 29 | 23 | 319 |
+| last60d | 2026-10-17 | 12 | 524 | 421 | 76 | 47 | 821 |
+| 90d | 2026-09-17 | 16 | 851 | 549 | 137 | 64 | 1401 |
+| last180d | 2026-06-19 | 29 | 1705 | 693 | 255 | 79 | 2837 |
+| 360d | 2025-12-21 | 51 | 3002 | 954 | 519 | 122 | 5149 |
+| last720d | 2024-12-26 | 80 | 5493 | 1242 | 1789 | 214 | 5297 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [langflow-1.14.0-py3-none-any.whl](https://github.com/langflow-ai/langflow/releases/download/v1.14.0/langflow-1.14.0-py3-none-any.whl) | 5.8 KiB | `other` |
-| [langflow_base-1.14.0-py3-none-any.whl](https://github.com/langflow-ai/langflow/releases/download/v1.14.0/langflow_base-1.14.0-py3-none-any.whl) | 18.1 MiB | `other` |
+| [langflow-1.14.1-py3-none-any.whl](https://github.com/langflow-ai/langflow/releases/download/v1.14.1/langflow-1.14.1-py3-none-any.whl) | 5.8 KiB | `other` |
+| [langflow_base-1.14.1-py3-none-any.whl](https://github.com/langflow-ai/langflow/releases/download/v1.14.1/langflow_base-1.14.1-py3-none-any.whl) | 19.1 MiB | `other` |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for langflow lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:35:02Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:24:46Z._

@@ -32,35 +32,35 @@ x install langflow
 
 ## 发布
 
-- **最新版本**: `v1.14.0` (2026-12-08)
+- **最新版本**: `v1.14.1` (2026-12-15)
 - **最近提交**: 2026-12-15
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 157,294 · **Fork**: 10,502 · **开放 issue**: 3,673 · **贡献者**: 452
+- **Star**: 157,327 · **Fork**: 10,504 · **开放 issue**: 3,675 · **贡献者**: 452
 
 ## 累计统计
 
-- **发布数**: 324 · **已合并 PR**: 8443 · **开放 PR**: 1263 · **已关闭 issue**: 3452 · **开放 issue**: 221 · **提交数**: 20125
+- **发布数**: 325 · **已合并 PR**: 8444 · **开放 PR**: 1267 · **已关闭 issue**: 3459 · **开放 issue**: 216 · **提交数**: 20125
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 4 | 264 | 252 | 23 | 28 | 318 |
-| last60d | 2026-10-16 | 11 | 528 | 418 | 70 | 52 | 820 |
-| 90d | 2026-09-16 | 16 | 870 | 547 | 131 | 69 | 1400 |
-| last180d | 2026-06-18 | 28 | 1708 | 689 | 249 | 84 | 2836 |
-| 360d | 2025-12-20 | 50 | 3002 | 951 | 514 | 127 | 5148 |
-| last720d | 2024-12-25 | 79 | 5498 | 1238 | 1787 | 219 | 5297 |
+| 30d | 2026-11-16 | 5 | 249 | 253 | 29 | 23 | 319 |
+| last60d | 2026-10-17 | 12 | 524 | 421 | 76 | 47 | 821 |
+| 90d | 2026-09-17 | 16 | 851 | 549 | 137 | 64 | 1401 |
+| last180d | 2026-06-19 | 29 | 1705 | 693 | 255 | 79 | 2837 |
+| 360d | 2025-12-21 | 51 | 3002 | 954 | 519 | 122 | 5149 |
+| last720d | 2024-12-26 | 80 | 5493 | 1242 | 1789 | 214 | 5297 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [langflow-1.14.0-py3-none-any.whl](https://github.com/langflow-ai/langflow/releases/download/v1.14.0/langflow-1.14.0-py3-none-any.whl) | 5.8 KiB | `other` |
-| [langflow_base-1.14.0-py3-none-any.whl](https://github.com/langflow-ai/langflow/releases/download/v1.14.0/langflow_base-1.14.0-py3-none-any.whl) | 18.1 MiB | `other` |
+| [langflow-1.14.1-py3-none-any.whl](https://github.com/langflow-ai/langflow/releases/download/v1.14.1/langflow-1.14.1-py3-none-any.whl) | 5.8 KiB | `other` |
+| [langflow_base-1.14.1-py3-none-any.whl](https://github.com/langflow-ai/langflow/releases/download/v1.14.1/langflow_base-1.14.1-py3-none-any.whl) | 19.1 MiB | `other` |
 
 ## 改进这些数据
 
@@ -71,4 +71,4 @@ langflow 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T21:35:03Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T15:24:47Z._
