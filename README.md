@@ -33,27 +33,27 @@ Total: **1,989,539** lines of code across **9697** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.14.1` (2026-12-15)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-26
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 157,509 · **Forks**: 10,546 · **Open issues**: 3,710 · **Contributors**: 452
+- **Stars**: 157,537 · **Forks**: 10,551 · **Open issues**: 3,710 · **Contributors**: 452
 
 ## Totals (cumulative)
 
-- **Releases**: 325 · **Merged PRs**: 8498 · **Open PRs**: 1352 · **Closed issues**: 3472 · **Open issues**: 238 · **Commits**: 20129
+- **Releases**: 325 · **Merged PRs**: 8499 · **Open PRs**: 1361 · **Closed issues**: 3472 · **Open issues**: 238 · **Commits**: 20130
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 3 | 206 | 296 | 35 | 43 | 246 |
-| last60d | 2026-10-27 | 9 | 505 | 455 | 75 | 67 | 766 |
-| 90d | 2026-09-27 | 15 | 802 | 589 | 117 | 84 | 1313 |
-| last180d | 2026-06-29 | 28 | 1675 | 766 | 252 | 100 | 2742 |
-| 360d | 2025-12-31 | 51 | 3042 | 1040 | 518 | 143 | 5145 |
-| last720d | 2025-01-05 | 80 | 5511 | 1326 | 1770 | 235 | 5269 |
+| 30d | 2026-11-27 | 3 | 197 | 286 | 33 | 42 | 143 |
+| last60d | 2026-10-28 | 9 | 495 | 458 | 75 | 67 | 711 |
+| 90d | 2026-09-28 | 15 | 785 | 596 | 117 | 84 | 1164 |
+| last180d | 2026-06-30 | 28 | 1659 | 772 | 251 | 100 | 2678 |
+| 360d | 2026-01-01 | 51 | 3043 | 1049 | 518 | 143 | 5101 |
+| last720d | 2025-01-06 | 80 | 5506 | 1335 | 1765 | 235 | 5270 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for langflow lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:51:14Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:50:31Z._
