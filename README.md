@@ -38,22 +38,22 @@ Total: **1,989,713** lines of code across **9699** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 157,622 · **Forks**: 10,595 · **Open issues**: 3,737 · **Contributors**: 452
+- **Stars**: 157,632 · **Forks**: 10,608 · **Open issues**: 3,739 · **Contributors**: 452
 
 ## Totals (cumulative)
 
-- **Releases**: 325 · **Merged PRs**: 8608 · **Open PRs**: 1396 · **Closed issues**: 3526 · **Open issues**: 211 · **Commits**: 20132
+- **Releases**: 325 · **Merged PRs**: 8608 · **Open PRs**: 1412 · **Closed issues**: 3526 · **Open issues**: 213 · **Commits**: 20132
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 266 | 294 | 34 | 58 | 147 |
-| last60d | 2026-11-02 | 9 | 596 | 475 | 78 | 82 | 715 |
-| 90d | 2026-10-03 | 14 | 857 | 613 | 119 | 98 | 1168 |
-| last180d | 2026-07-05 | 28 | 1747 | 805 | 261 | 113 | 2682 |
-| 360d | 2026-01-06 | 51 | 3134 | 1084 | 534 | 149 | 5105 |
-| last720d | 2025-01-11 | 80 | 5593 | 1369 | 1788 | 210 | 5232 |
+| 30d | 2026-12-03 | 2 | 251 | 297 | 32 | 60 | 147 |
+| last60d | 2026-11-03 | 9 | 581 | 484 | 78 | 84 | 715 |
+| 90d | 2026-10-04 | 14 | 855 | 626 | 118 | 100 | 1168 |
+| last180d | 2026-07-06 | 28 | 1744 | 821 | 260 | 115 | 2682 |
+| 360d | 2026-01-07 | 51 | 3123 | 1100 | 530 | 151 | 5105 |
+| last720d | 2025-01-12 | 80 | 5591 | 1384 | 1787 | 212 | 5232 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for langflow lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:49:17Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:36:39Z._
